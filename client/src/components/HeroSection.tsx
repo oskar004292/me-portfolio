@@ -112,7 +112,7 @@ export default function HeroSection() {
           </button>
           {/* GitHub */}
           <a
-            href="https://github.com/"
+            href="https://github.com/radu985"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Open GitHub"
