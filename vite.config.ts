@@ -14,4 +14,9 @@ export default defineConfig({
     outDir: path.resolve(import.meta.dirname, "dist"),
     emptyOutDir: true,
   },
+  preview: {
+    host: true,
+    port: 4173,
+    strictPort: true,
+  },
 });

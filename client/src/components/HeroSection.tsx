@@ -112,7 +112,7 @@ export default function HeroSection() {
           </button>
           {/* GitHub */}
           <a
-            href="https://github.com/radu985"
+            href="https://github.com/goalworksinfo"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Open GitHub"
@@ -224,7 +224,7 @@ export default function HeroSection() {
           >
             <span className="block text-xl md:text-2xl text-muted-foreground font-light mb-2">Hello 👋, I'm</span>
             <span className="block text-5xl md:text-7xl font-display font-bold bg-gradient-to-r from-primary via-secondary to-accent bg-clip-text text-transparent mb-4">
-              Radu Camelia
+              Oskar Rubin
             </span>
           </motion.h1>
 
@@ -246,7 +246,7 @@ export default function HeroSection() {
             transition={{ duration: 0.8, delay: 0.9 }}
           >
             <p className="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            <strong>As a senior developer in MERN-stack,Next.js,mobile,Wordpress and Python </strong>, I have hands-on experience delivering scalable, secure, and high-performance solutions. With expertise across web, mobile, and decentralized applications, I can build end-to-end systems that seamlessly integrate the latest technologies.
+            <strong>As a full-stack JavaScript developer in React.js, Next.js, Node.js, Wordpress and Python </strong>, I have hands-on experience delivering scalable, secure, and high-performance solutions. With expertise across web, mobile, and decentralized applications, I can build end-to-end systems that seamlessly integrate the latest technologies.
             </p>
           </motion.div>
 
