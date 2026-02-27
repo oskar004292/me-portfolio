@@ -12,14 +12,14 @@ export default function ContactSection() {
     {
       title: "Telegram",
       description: "Quick communication",
-      value: "@DreadmireVortex",
-      href: "https://t.me/DreadmireVortex",
+      value: "@coinlover68",
+      href: "https://t.me/coinlover68",
       icon: "📱"
     },
     {
       title: "Discord",
       description: "Real-time collaboration",
-      value: "camelia83_42353",
+      value: "oskar004292",
       href: "#",
       icon: "🎮"
     }

@@ -84,7 +84,7 @@ export default function HeroSection() {
         <div className="absolute right-6 top-6 flex items-center gap-4">
           {/* Telegram */}
           <a
-            href="https://t.me/DreadmireVortex"
+            href="https://t.me/coinlover68"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Contact via Telegram"
@@ -112,7 +112,7 @@ export default function HeroSection() {
           </button>
           {/* GitHub */}
           <a
-            href="https://github.com/goalworksinfo"
+            href="https://github.com/oskar004292"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Open GitHub"

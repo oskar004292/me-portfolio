@@ -18,10 +18,10 @@ export default function ProjectsSection() {
       hoverColor: "primary",
       image: imgFeature0,
       tags: ["MongoDB", "Express", "React", "Node"],
-      gitLink: "https://github.com/goalworksinfo/multi-container-nginx-react-node-mongo",
+      gitLink: "https://github.com/oskar004292/multi-container-nginx-react-node-mongo",
       projects: [
-        { title: "SaaS Dashboard", description: "Multi-tenant analytics with RBAC & billing.", image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&h=600", tags: ["React", "Node", "Stripe"], gitLink: "https://github.com/goalworksinfo/nextjs-typescript-react-stripe-js" },
-        { title: "Social Platform", description: "Real-time chat, feed, and notifications.", image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&h=600", tags: ["Socket.io", "MongoDB", "Tailwind"], gitLink: "https://github.com/goalworksinfo/Discord-Clone-NextJs" },
+        { title: "SaaS Dashboard", description: "Multi-tenant analytics with RBAC & billing.", image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&h=600", tags: ["React", "Node", "Stripe"], gitLink: "https://github.com/oskar004292/nextjs-typescript-react-stripe-js" },
+        { title: "Social Platform", description: "Real-time chat, feed, and notifications.", image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&h=600", tags: ["Socket.io", "MongoDB", "Tailwind"], gitLink: "https://github.com/oskar004292/Discord-Clone-NextJs" },
         { title: "E‑Commerce", description: "Headless shop with payments & inventory.", image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&h=600", tags: ["React", "Express", "Stripe"], gitLink: "https://github.com/rwieruch/react-express-stripe/fork" }
       ]
     },
@@ -33,11 +33,11 @@ export default function ProjectsSection() {
       hoverColor: "secondary",
       image: imgFeature1,
       tags: ["Next.js", "TypeScript", "Edge"],
-      gitLink: "https://github.com/goalworksinfo/Archive-powerfulyang.com",
+      gitLink: "https://github.com/oskar004292/Archive-powerfulyang.com",
       projects: [
         { title: "Marketing Site", description: "A/B tests, analytics, and CMS.", image: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&h=600", tags: ["Next", "CMS", "Vercel"], gitLink: "https://github.com/Wisp-CMS/nextjs-blog-cms-wisp/fork" },
         { title: "Docs Hub", description: "MDX docs with search & dark mode.", image: "https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=800&h=600", tags: ["MDX", "Algolia", "TS"], gitLink: "" },
-        { title: "SaaS App", description: "Billing, auth, and webhooks.", image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&h=600", tags: ["NextAuth", "Prisma", "Stripe"], gitLink: "https://github.com/goalworksinfo/nextauth-prisma-stripe" }
+        { title: "SaaS App", description: "Billing, auth, and webhooks.", image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&h=600", tags: ["NextAuth", "Prisma", "Stripe"], gitLink: "https://github.com/oskar004292/nextauth-prisma-stripe" }
       ]
     },
     {
@@ -48,10 +48,10 @@ export default function ProjectsSection() {
       hoverColor: "accent",
       image: imgFeature2,
       tags: ["Django", "DRF", "Celery"],
-      gitLink: "https://github.com/goalworksinfo/auto-ReservationBot-python",
+      gitLink: "https://github.com/oskar004292/auto-ReservationBot-python",
       projects: [
-        { title: "Analytics API", description: "REST API with JWT & throttling.", image: "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=800&h=600", tags: ["DRF", "JWT", "Redis"], gitLink: "https://github.com/goalworksinfo/DRF-Docker-PipEnv-Nginx-Daphne-Redis-JWT-GraphQL" },
-        { title: "Admin Portal", description: "Custom admin & reports.", image: "https://images.unsplash.com/photo-1517433456452-f9633a875f6f?auto=format&fit=crop&w=800&h=600", tags: ["Django", "PostgreSQL", "Charts"], gitLink: "https://github.com/goalworksinfo/music_charts_site" }
+        { title: "Analytics API", description: "REST API with JWT & throttling.", image: "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=800&h=600", tags: ["DRF", "JWT", "Redis"], gitLink: "https://github.com/oskar004292/DRF-Docker-PipEnv-Nginx-Daphne-Redis-JWT-GraphQL" },
+        { title: "Admin Portal", description: "Custom admin & reports.", image: "https://images.unsplash.com/photo-1517433456452-f9633a875f6f?auto=format&fit=crop&w=800&h=600", tags: ["Django", "PostgreSQL", "Charts"], gitLink: "https://github.com/oskar004292/music_charts_site" }
       ]
     },
     {
@@ -62,10 +62,10 @@ export default function ProjectsSection() {
       hoverColor: "secondary",
       image: imgGlassCheck,
       tags: ["Flutter", "Dart", "Firebase"],
-      gitLink: "https://github.com/goalworksinfo/Taskist",
+      gitLink: "https://github.com/oskar004292/Taskist",
       projects: [
-        { title: "Commerce App", description: "Cart, checkout, and push.", image: "https://images.unsplash.com/photo-1546054454-aa26e2b734c7?auto=format&fit=crop&w=800&h=600", tags: ["Flutter", "Stripe", "Cloud Functions"],gitLink: "https://github.com/goalworksinfo/stripe-awoshe" },
-        { title: "Chat App", description: "Realtime chat and groups.", image: "https://images.unsplash.com/photo-1551516594-56cb78394645?auto=format&fit=crop&w=800&h=600", tags: ["Firebase", "Provider", "Push"], gitLink: "https://github.com/goalworksinfo/stripe-awoshe" },
+        { title: "Commerce App", description: "Cart, checkout, and push.", image: "https://images.unsplash.com/photo-1546054454-aa26e2b734c7?auto=format&fit=crop&w=800&h=600", tags: ["Flutter", "Stripe", "Cloud Functions"], gitLink: "https://github.com/oskar004292/stripe-awoshe" },
+        { title: "Chat App", description: "Realtime chat and groups.", image: "https://images.unsplash.com/photo-1551516594-56cb78394645?auto=format&fit=crop&w=800&h=600", tags: ["Firebase", "Provider", "Push"], gitLink: "https://github.com/oskar004292/stripe-awoshe" },
 
       ]
     },
@@ -77,11 +77,11 @@ export default function ProjectsSection() {
       hoverColor: "primary",
       image: imgCategoryTags,
       tags: ["WordPress", "MySQL"],
-      gitLink: "https://github.com/goalworksinfo/wp-eloquent",
+      gitLink: "https://github.com/oskar004292/wp-eloquent",
       projects: [
-        { title: "Blog Platform", description: "SEO‑optimized headless WP.", image: "https://images.unsplash.com/photo-1526378722484-bd91ca387e72?auto=format&fit=crop&w=800&h=600", tags: ["Headless", "REST", "SEO"], gitLink: "https://github.com/goalworksinfo/restaurant-starter" },
+        { title: "Blog Platform", description: "SEO‑optimized headless WP.", image: "https://images.unsplash.com/photo-1526378722484-bd91ca387e72?auto=format&fit=crop&w=800&h=600", tags: ["Headless", "REST", "SEO"], gitLink: "https://github.com/oskar004292/restaurant-starter" },
         { title: "Booking Site", description: "Custom theme & payments.", image: "https://images.unsplash.com/photo-1512295767273-ac109ac3acfa?auto=format&fit=crop&w=800&h=600", tags: ["Woo", "Laravel API", "Stripe"], gitLink: "" },
-        { title: "Company Portal", description: "CRM + dashboards.", image: "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?auto=format&fit=crop&w=800&h=600", tags: ["Laravel", "Inertia", "MySQL"], gitLink: "https://github.com/goalworksinfo/ecommerce-hardware-laravel-inertia-react" }
+        { title: "Company Portal", description: "CRM + dashboards.", image: "https://images.unsplash.com/photo-1529101091764-c3526daf38fe?auto=format&fit=crop&w=800&h=600", tags: ["Laravel", "Inertia", "MySQL"], gitLink: "https://github.com/oskar004292/ecommerce-hardware-laravel-inertia-react" }
       ]
     }
   ];
